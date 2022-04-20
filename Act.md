@@ -5,6 +5,7 @@
 
 Return to Main Pages:
 
+- [[Home]]
 - [[The Team]] 
 - [[The Platform]]
 - [[The Machinery]]
