@@ -8,5 +8,6 @@ Main Pages:
 - [[The Platform]]
 - [[The Machinery]]
 - [[Schedule]]
+- [[Narrative]]
 - [[Concept Art/Ideation]]
 - [[Music and SFX Ideation]]
