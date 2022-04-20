@@ -20,3 +20,8 @@ Sub Pages:
 
 - [[Act]]
 - [[Scene]]
+- [[Puppet]]
+- [[Prop]]
+- [[Anchor]]
+- [[Strings]]
+- [[Stage]]
