@@ -31,7 +31,7 @@ Roles:
 Huw Spreadbrough - 102584865
 - 
 Roles:
-- [[SFX]]
+- SFX
 - Level ([[Scene]]) Design
 
 Joseph K - 
