@@ -9,4 +9,5 @@ Main Pages:
 - [[The Machinery]]
 - [[Brand Identity and Intended Audience]]
 - [[Schedule]]
+- [[Narrative]]
 - [[Music and SFX Ideation]]
