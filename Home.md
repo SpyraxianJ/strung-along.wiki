@@ -4,7 +4,17 @@ Two possessed puppets are forced to perform a creepy play with the goal of escap
 
 Strung Along is a puzzle-platforming game where the players control marionette puppets that have come alive and are attempting to escape the cursed stage play. The game is separated into three Acts, which focus on the different and evolving mechanics related to the strings that bind the puppets to the stage.  The game is a two player experience, with each controlling a separate puppet and working together, using the string mechanics, to solve puzzles, platform around the stage and reach the goals to progress each Scene.   
 
-[[This is a Test]] 
+Main Pages:
+
+[[The Team]] 
+[[The Platform]]
 [[The Machinery]]
+[[Brand Identity and Intended Audience]]
+[[Schedule]]
+[[Concept Art/Ideation]]
+[[Music and SFX Ideation]]
+
+Sub Pages:
+
 [[Act]]
 [[Scene]]
