@@ -1,4 +1,4 @@
-Welcome to the strung-along wiki!
+Welcome to the Strung Along wiki!
 
 Two possessed [[puppet]]s are forced to perform a creepy play with the goal of escaping. Work together by tangling and untangling your [[strings]] to solve puzzles and and reach the end of the performance.
 
