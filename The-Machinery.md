@@ -1,4 +1,11 @@
-This is the machinery page
+Mechanics
+- 
+
+Programming
+- 
+
+Diagrams
+- 
 
 Main Pages:
 -
