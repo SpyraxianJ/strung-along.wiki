@@ -64,13 +64,13 @@ Producer – Keeping team on track, co-ordinating team effort towards achieving 
 Making sure team members stick to the Gantt chart or reallocating resources if goals are not
 going to be met.
 
-Character Controller – Designing and tuning the feel of the character. Coding different
+Character Controller Programming – Designing and tuning the feel of the character. Coding different
 mechanics to enable character to move around and interact with environment.
 
 Unity Support – Everything Unity: Adding assets from the artists, linking scripts to objects,
 working with camera, and defining global setup objects for the game.
 
-Level Manager – Designing the script for transitioning between levels with specific attention
+Level Manager Programming – Designing the script for transitioning between levels with specific attention
 to instantiating/revealing objects at the right time.
 
 Level Design – Designing the puzzles that each level will contain. Creating an engaging
