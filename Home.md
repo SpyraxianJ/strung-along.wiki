@@ -19,9 +19,10 @@ Sub Pages:
 - 
 
 - [[Act]]
-- [[Scene]]
-- [[Puppet]]
-- [[Prop]]
 - [[Anchor]]
-- [[Strings]]
+- [[Prop]]
+- [[Puppet]]
+- [[Scene]]
 - [[Stage]]
+- [[Strings]]
+
