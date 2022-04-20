@@ -3,6 +3,7 @@
 - The puppets will work together to reach their respective glowing goals (colour coded for each player) within each Scene. After reaching these goals, the scene will be complete and all props, anchors and puppets will rise/slide off the stage.  
 
 Return to Main Pages:
+-
 
 - [[Home]]
 - [[The Team]] 
