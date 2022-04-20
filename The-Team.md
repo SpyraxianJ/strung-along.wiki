@@ -1,10 +1,12 @@
 Designers
 
 Andrew  - 103001255
+- 
 Roles:
 - Programmer
 
 Angus McDonald - 102099453
+- 
 - Lead
 
 Dennys Reeb - 101974546
