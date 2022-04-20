@@ -15,5 +15,6 @@ Main Pages:
 - [[The Platform]]
 - [[Brand Identity and Intended Audience]]
 - [[Schedule]]
+- [[Narrative]]
 - [[Concept Art/Ideation]]
 - [[Music and SFX Ideation]]
