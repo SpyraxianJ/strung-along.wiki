@@ -6,15 +6,15 @@ Strung Along is a puzzle-platforming game where the players control marionette p
 
 Main Pages:
 
-[[The Team]] 
-[[The Platform]]
-[[The Machinery]]
-[[Brand Identity and Intended Audience]]
-[[Schedule]]
-[[Concept Art/Ideation]]
-[[Music and SFX Ideation]]
+- [[The Team]] 
+- [[The Platform]]
+- [[The Machinery]]
+- [[Brand Identity and Intended Audience]]
+- [[Schedule]]
+- [[Concept Art/Ideation]]
+- [[Music and SFX Ideation]]
 
 Sub Pages:
 
-[[Act]]
-[[Scene]]
+- [[Act]]
+- [[Scene]]
