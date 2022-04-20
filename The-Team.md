@@ -47,5 +47,6 @@ Main Pages:
 - [[The Machinery]]
 - [[Brand Identity and Intended Audience]]
 - [[Schedule]]
+- [[Narrative]]
 - [[Concept Art/Ideation]]
 - [[Music and SFX Ideation]]
