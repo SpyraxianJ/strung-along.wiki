@@ -7,14 +7,14 @@ Roles:
 Angus McDonald - 102099453
 - 
 Roles:
-- Level Design
+- Level ([[Scene]]) Design
 - SFX
 
 Dennys Reeb - 101974546
 - 
 Roles:
 - Rigging/Animation
-- Level Design
+- Level ([[Scene]]) Design
 
 Dylan Jarvis - 102093138
 - 
@@ -25,14 +25,14 @@ Roles:
 Harper Davis - 102730451
 - 
 Roles:
-- Level Manager Programming
+- Level ([[Scene]]) Manager Programming
 - Unity Support
 
 Huw Spreadbrough - 102584865
 - 
 Roles:
 - SFX
-- Level Design
+- Level ([[Scene]]) Design
 
 Joseph K - 
 - 
@@ -48,7 +48,7 @@ Roles:
 Skye Baxter - 102115142
 - 
 Roles:
-- Environment/Prop Design
+- Environment/[[Prop]] Design
 - Particles
 
 Tim David - 102565077
@@ -70,10 +70,10 @@ mechanics to enable character to move around and interact with environment.
 Unity Support – Everything Unity: Adding assets from the artists, linking scripts to objects,
 working with camera, and defining global setup objects for the game.
 
-Level Manager Programming – Designing the script for transitioning between levels with specific attention
+Level ([[Scene]]) Manager Programming – Designing the script for transitioning between [[scene]]s with specific attention
 to instantiating/revealing objects at the right time.
 
-Level Design – Designing the puzzles that each level will contain. Creating an engaging
+Level ([[Scene]]) Design – Designing the puzzles that each [[scene]] will contain. Creating an engaging
 difficulty arc that incorporates changing mechanics.
 
 SFX – Capturing/procuring sound files to be used in the game. Designing what sounds should
@@ -81,7 +81,7 @@ happen during what actions. Also responsible for engaging with the composer.
 
 Character Design – Creating the 3D models of the characters and NPC’s.
 
-Environment/Props Design – Designing the environment assets like platforms, backgrounds
+Environment/[[Prop]] Design – Designing the environment assets like platforms, backgrounds
 and objects that the characters can hold.
 
 Particles – Designing particle effects.
