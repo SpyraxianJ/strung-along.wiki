@@ -57,6 +57,44 @@ Roles:
 - Character Controller Programming
 - Unity Support
 
+Definition of Responsibilities
+-
+
+Producer – Keeping team on track, co-ordinating team effort towards achieving goals.
+Making sure team members stick to the Gantt chart or reallocating resources if goals are not
+going to be met.
+
+Character Controller – Designing and tuning the feel of the character. Coding different
+mechanics to enable character to move around and interact with environment.
+
+Unity Support – Everything Unity: Adding assets from the artists, linking scripts to objects,
+working with camera, and defining global setup objects for the game.
+
+Level Manager – Designing the script for transitioning between levels with specific attention
+to instantiating/revealing objects at the right time.
+
+Level Design – Designing the puzzles that each level will contain. Creating an engaging
+difficulty arc that incorporates changing mechanics.
+
+SFX – Capturing/procuring sound files to be used in the game. Designing what sounds should
+happen during what actions. Also responsible for engaging with the composer.
+
+Character Design – Creating the 3D models of the characters and NPC’s.
+
+Environment/Props Design – Designing the environment assets like platforms, backgrounds
+and objects that the characters can hold.
+
+Particles – Designing particle effects.
+
+Texturing – Giving all game objects realistic texturing, specific attention to wood and/or
+cardboard for most of the props and environment.
+
+Rigging/Animation – Linking an animation frame to the character models as well as
+animating their different states of motion.
+
+UI Programming – Designing the main menu as well as the settings panel where global game
+settings can be changed.
+
 Main Pages:
 - 
 
