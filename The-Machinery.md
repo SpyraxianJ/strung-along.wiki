@@ -1,6 +1,18 @@
 # Mechanics
 
-Strung Along is a game centred around a combination of platforming and puzzle solving in the setting of a cursed puppet show. To achieve this, players must use mechanics centred around the use of the strings the bind the [[puppet]]s to the stage. 
+Strung Along is a game centred around a combination of platforming and puzzle solving in the setting of a cursed [[puppet]] show. To achieve this, players must use [[puppet]] themed mechanics centred around the use of the [[strings]] the bind them to the [[stage]].
+
+## Core Mechanics
+
+As a platformer, Strung Along plays with standard 3D movement mechanics. Players have omni-directional movement with the speed of their movement being effected by both input strength and time committed to the movement. press down the keys lightly, or leaning lightly in a direction on controller, will cause the player to walk slowly in that direction. Pushing firmly/Holding fully in a direction will cause the [[puppet]] to to start running in that direction. Speed will also increase slightly after moving for a brief moment, building momentum as the [[puppet]] moves from a standstill into a run. [[Puppet]]s will also have realistic follow through on their animations, with the puppet finishing their movement smoothly into a stop when the player lets go of their input.
+
+Jumping will use similar input strength mechanics to the movement. The height of the players jump will be influenced by the length of the jump input. If the player taps the jump button, the [[puppet]] will only perform a small hop, however, if the player holds the jump button, the [[puppet]] will perform a much higher jump. Similar to the movement, the jump landing will also have a realistic follow through animation. 
+
+The [[puppet]] will also have an interact button. This will be a multi-purpose button which can be used to interact with certain [[prop]]s. Some [[prop]]s will be draggable, so using the interact button, the player can grab them and pull/push them in a fixed direction to help them solve the puzzle in some [[scene]]s. Additionally, there are levers which can be used to manipulate the [[anchor]]s which the [[puppet]]s [[strings]] are attached to. To use these levers, the player will press the interact button to have their character pull the lever. In regards to animations, the different interactions players can have using the interact button will have their own animations, such as pulling a lever or pushing/pulling a [[prop]]. When used in a neutral setting, the interact button will cause the player to perform a small grab animation. During the games second and third [[act]], the player will be able to use this to grab their fellow [[puppet]] to make use of the elastic [[string]] slingshot mechanic. 
+
+There will also be a button for climbing your own strings. As mentioned in the [[strings]] section bellow, players will be able to climb their own [[strings]]. To avoid overusing the interact button, we decided to give climbing its own input.
+
+As the game progresses. a new button will be added to control [[anchor]]s in the games third [[act]]. 
 
 ## The Strings:
 
@@ -20,7 +32,7 @@ For example, there is a [[scene]] in [[act]] 1 where the players are required to
 
 ### Climbing
 
-Another use for the strings in Strung Along 
+Another use for the [[strings]] in Strung Along is climbing. Players will be able to climb their own [[strings]] and perform a small jump off them in order to reach higher platforms. This is balanced through the range mechanics mentioned above. When a player climbs their [[strings]] they will get closer to the [[anchor]], and as a result, have less range of movement. This way, players will need to rely on moving their [[anchor]] directly next to high object in order to reach them when letting go of their [[strings]].
 
 ## The Progression
 
@@ -28,9 +40,11 @@ The progression of the game follows the same type of structure as a traditional 
 
 ### Act 1
 
-[[Act]] 1 of the game serves as the introduction to the game, with simple and intuitive puzzles that teach the player how to pilot the [[puppet]] they play as well as the core uses and limitations
+[[Act]] 1 of the game serves as the introduction to the game, with simple and intuitive puzzles in each [[scene]] that teach the player how to pilot the [[puppet]] they play as well as use the core string mechanics. The [[scene]]s will focus around basic platforming, climbing your strings, tangling your strings and using the interact button to pull levers and move certain [[prop]]s around. [[Scene]]s in the first [[act]] are intended to be more straightforward to ease the players into the game and its narrative. Thematically, the first [[act]] of the game will take place in a fancy garden, with [[prop]]s consisting of hedges, fountains, statues and other fancy garden decorations. The act will conclude with special windmill [[scene]], which when completed, will grant the puppets elastic [[string]]s for use in the following [[act]]s.   
 
 ### Act 2
+
+
 
 ### Act 3
 
