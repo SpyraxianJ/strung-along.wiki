@@ -44,7 +44,7 @@ The progression of the game follows the same type of structure as a traditional 
 
 ### Act 2
 
-
+The games second [[act]] will expand on the core mechanics by adding new elastic [[strings]]. These new [[strings]] add the ability to slingshot your fellow [[puppet]] across the stage to reach certain platforms in order to complete each [[scene]]. The way this slingshot mechanics works is through the interact button. Players can grab hold of the other player
 
 ### Act 3
 
