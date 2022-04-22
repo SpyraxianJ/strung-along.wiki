@@ -11,9 +11,6 @@ The progression of the game follows the same type of structure as a traditional 
 Programming
 - 
 
-Diagrams
-- 
-
 Main Pages:
 -
 
