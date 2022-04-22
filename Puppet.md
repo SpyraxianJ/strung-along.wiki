@@ -1,4 +1,5 @@
-
+- the puppets are the playable characters.
+- The players will control these puppets, either through their controller or keyboard, and pilot them around the [[scene]] to solve puzzles and progress the game. 
 
 Return to Main Pages:
 -
