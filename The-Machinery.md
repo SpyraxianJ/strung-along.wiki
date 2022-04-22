@@ -44,9 +44,11 @@ The progression of the game follows the same type of structure as a traditional 
 
 ### Act 2
 
-The games second [[act]] will expand on the core mechanics by adding new elastic [[strings]]. These new [[strings]] add the ability to slingshot your fellow [[puppet]] across the stage to reach certain platforms in order to complete each [[scene]]. The way this slingshot mechanics works is through the interact button. Players can grab hold of the other player
+The games second [[act]] will expand on the core mechanics by adding new elastic [[strings]]. These new [[strings]] add the ability to slingshot your fellow [[puppet]] across the stage to reach certain platforms in order to complete each [[scene]]. The way this slingshot mechanics works is through the interact button. Players can grab hold of the other player and pull them away from their [[anchor]]. Once they reach the edge of the range, the [[strings]] for the [[puppet]] being pulled will start to glow and an indicator will appear to help aim the slingshot. Once the [[strings]] are glowing, the player performing the pulling action can let go to slingshot the other [[puppet]] across the [[stage]]. This slingshot mechanic will be the basis for the majority of [[scene]]s within the second [[act]] of the game. The challenge will also increase in the second [[act]], with the puzzles in each [[scene]] being more complicated than the last [[act]]. As for the theming of this [[act]], this one will take place within a large mansion setting. The [[prop]]s in this scene will consist of tables, chairs, stairways and even a chandelier. This [[act]] will conclude with this very chandelier in a big final [[scene]] where the players will need to use their slingshot mechanic to flying into destructible [[prop]]s as they complete the [[scene]]. Completing this [[act]] will grant the [[puppet]]s the ability to control their own [[anchor]] points and the ability to grapple using their [[strings]].  
 
 ### Act 3
+
+
 
 # Programming
 
