@@ -40,7 +40,7 @@ The progression of the game follows the same type of structure as a traditional 
 
 ### Act 1
 
-[[Act]] 1 of the game serves as the introduction to the game, with simple and intuitive puzzles in each [[scene]] that teach the player how to pilot the [[puppet]] they play as well as use the core string mechanics. The [[scene]]s will focus around basic platforming, climbing your strings, tangling your strings and using the interact button to pull levers and move certain [[prop]]s around. [[Scene]]s in the first [[act]] are intended to be more straightforward to ease the players into the game and its narrative. Thematically, the first [[act]] of the game will take place in a fancy garden, with [[prop]]s consisting of hedges, fountains, statues and other fancy garden decorations. The act will conclude with special windmill [[scene]], which when completed, will grant the puppets elastic [[strings]] for use in the following [[act]]s.   
+[[Act]] two of the game serves as the introduction to the game, with simple and intuitive puzzles in each [[scene]] that teach the player how to pilot the [[puppet]] they play as well as use the core string mechanics. The [[scene]]s will focus around basic platforming, climbing your strings, tangling your strings and using the interact button to pull levers and move certain [[prop]]s around. [[Scene]]s in the first [[act]] are intended to be more straightforward to ease the players into the game and its narrative. Thematically, the first [[act]] of the game will take place in a fancy garden, with [[prop]]s consisting of hedges, fountains, statues and other fancy garden decorations. The act will conclude with special windmill [[scene]], which when completed, will grant the puppets elastic [[strings]] for use in the following [[act]]s.   
 
 ### Act 2
 
@@ -48,7 +48,9 @@ The games second [[act]] will expand on the core mechanics by adding new elastic
 
 ### Act 3
 
+[[Act]] three is the final [[act]] of the game, and focuses on the use of the new grappling mechanic as well as the ability for the player to move their own [[anchor]] point.
 
+The [[scene]]s in this act have the most difficult and complex puzzles in the game and centre around the new mechanics mentioned above. 
 
 # Programming
 
