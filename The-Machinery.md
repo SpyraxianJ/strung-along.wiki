@@ -11,7 +11,6 @@ The usage and limitations of the [[puppet]]s [[strings]] make up the core mechan
 The progression of the game follows the same type of structure as a traditional three [[act]] play. The game is separated into thirds based on the three [[act]] structure, with each puzzle/level within serving as a [[scene]] within the play. Each [[act]] contains a total of 8 [[scene]]s, with each concluding with a special [[scene]] with a more advanced puzzle which must be repeated, serving as a type of 'boss level' before the conclusion of the [[act]]. Completing these final [[scene]]s will complete the [[act]] and grant players a new ability which will feature as the primary focus of the puzzles in the following [[act]]. As for the first [[act]], the puzzles will focus on the base mechanics. 
 
 # Programming
-- 
 
 Main Pages:
 -
