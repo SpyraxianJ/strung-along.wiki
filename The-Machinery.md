@@ -1,5 +1,5 @@
 # Mechanics
-- 
+
 Strung Along is a game centred around a combination of platforming and puzzle solving in the setting of a cursed puppet show. To achieve this, players must use mechanics centred around the use of the strings the bind the [[puppet]]s to the stage. 
 
 ### The Strings:
