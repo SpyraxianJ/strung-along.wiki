@@ -1,4 +1,4 @@
-
+Strung Along is unique to other games within its genre due to its theming and aesthetic. 
 
 Main Pages:
 -
