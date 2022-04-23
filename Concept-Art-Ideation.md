@@ -53,6 +53,13 @@ Stage Concept
 </p>
 
 Modelled Props
+<p align="left">
+  <img 
+    width="524"
+    height="376"
+    src="https://user-images.githubusercontent.com/90430530/164909942-52f22f90-3dc0-4732-b05b-a26577157667.png"
+  >
+</p>
 
 Main Pages:
 -
