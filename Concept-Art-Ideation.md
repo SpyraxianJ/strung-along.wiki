@@ -52,8 +52,8 @@ Concept Sketches
     src="https://user-images.githubusercontent.com/90430530/164917206-aad226e1-225c-42b2-81e1-5d698db66889.png"
   >
   <img 
-    width="3281"
-    height="2293"
+    width="1000"
+    height="800"
     src="https://user-images.githubusercontent.com/90430530/164917216-5856c64d-dd5c-4796-926d-3d3cbaa46434.png"
   >
 </p>
