@@ -58,35 +58,35 @@ The [[scene]]s in this act have the most difficult and complex puzzles in the ga
 
 # Programming
 
-Currently the main priority for the programmers developing strung along is working on 'minimum viable product' features, the features that are required for the game to be playable at all. Along with this, we also have some programmers working on refactoring old code and maintaining it's readability to ensure that the easy to add, change and remove sections of code in the future with as little difficulty as possible, which is important for allowing the team to have the ability to make minor changes to the design without too much difficulty.
+Currently, the main priority for the programmers developing strung along is working on 'minimum viable product' features, the features that are required in order for the game to be playable. Along with this, we also have some programmers working on refactoring old code and maintaining it's readability, this will ensure that we will be able to add, change and remove sections of code in the future with as little difficulty as possible. This allows the team to have the ability to make minor changes to the design without too many complications.
 
 ### Character Controller
 
-The character controller is an easily adaptable controller that controls the [[puppet]]s and currently contains a large number of exposed inspector variables and features for designers to modify based on design requirements and playtest feedback.
+The character controller is an easily adaptable controller that controls the [[puppet]]s and currently contains a large number of exposed inspector variables and features, this will allow for designers to modify based on design requirements and playtest feedback.
 
 ![CharacterControlledr](https://user-images.githubusercontent.com/66589884/164910241-753a41ba-0acd-4e69-b603-bd0fb5c40c24.PNG)
 
 The physics for the [[puppet]]'s [[strings]] is currently in development and a high priority.
 
-Additionally, we are also experimenting with a root motion based controller, which features a different style of movement that integrates animation directly into the control of the [[puppet]], which we are currently considering as a potential direction for the controller.
+Additionally, we are also experimenting with a root motion based controller. This controller features a different style of movement that integrates animation directly into the control of the [[puppet]], which we are currently considering as a potential direction for the controller.
 
 ![RootMotion](https://user-images.githubusercontent.com/66589884/164910264-e9c0814f-5c30-484c-896e-e8f269f355bc.PNG)
 
 ### Input System
 
-The input system is a flexible system built upon Unity's new input manager which allows for complete control over the inputs being sent to the character controller, allowing it to be compatible with both keyboard and controllers.
+The input system is a flexible system built upon Unity's new input manager, which permits for complete control over the inputs being sent to the character controller, allowing it to be compatible with both keyboard and controllers.
 
-It also allows for an easy way to create the new inputs which will be required in the future such as grabbing and interacting with [[prop]]s and levers.
+It also grants for an easy way to create the new inputs which will be required in the future, such as, grabbing and interacting with [[prop]]s and levers.
 
-Aside from some minor additions, the input system is currently completely stable and functional, and will have any features added when they become required.
+Aside from some minor additions, the input system is currently completely stable and functional. More features will be added and adjusted as requirements change throughout production.
 
 ### Level Manager
 
-The level manager is an important system that allows for the changing of [[scene]]s within each [[act]] by activating/deactivating game objects and moving said game objects such as [[anchor]] points and [[prop]]s around to their required locations, along with being able to trigger the changing of said [[scene]]s.
+The level manager is an important system that allows for the changing of [[scene]]s within each [[act]] by activating/deactivating game objects and moving said game objects. These objects include; [[anchor]] points and [[prop]]s, and with this system it will be possible to move them around to their required locations, along with being able to trigger the changing of said [[scene]]s.
 
 ![LevelManager](https://user-images.githubusercontent.com/66589884/164910289-715edfcd-889f-48c4-a9af-81ea58baa74a.png)
 
-The level manager does this in a highly modular way that requires no unity inspector-based referencing to ensure it is easy for designers to create and modify [[scene]]s without hassle.
+The level manager does this in a highly modular way that requires no unity inspector-based referencing, this ensures it is easy for designers to create and modify [[scene]]s without hassle.
 
 ### Pausing and UI
 
