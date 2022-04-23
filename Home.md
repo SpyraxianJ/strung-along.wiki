@@ -1,5 +1,5 @@
 
-![Strung_Along_Logo](https://user-images.githubusercontent.com/90430530/164892360-85a1738a-f23f-4ed6-9bff-ffd877447607.png)
+![Strung_Along_Logo](https://user-images.githubusercontent.com/90430530/164892431-f268fc80-7981-4da5-a162-75e663a8ecc0.png)
 
 Welcome to the Strung Along wiki!
 
