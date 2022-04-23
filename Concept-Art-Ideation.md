@@ -2,20 +2,15 @@ Character Concepts
 
 Concept Sketches
 <p align="left">
-  <img 
-    width="563"
-    height="365"
-    src="https://user-images.githubusercontent.com/90430530/164916733-41bbcca2-5034-40d5-bf9f-f0b9bc7baed5.png"
-  >
 <img 
-    width="563"
-    height="365"
-    src="https://user-images.githubusercontent.com/90430530/164916784-3d85694f-6503-4dee-b134-b057c263e29b.png"
+    width="375"
+    height="560"
+    src="https://user-images.githubusercontent.com/90430530/164916970-a601eb9d-2e58-4581-81d1-3cedb691afa5.png"
   >
   <img 
-    width="563"
-    height="365"
-    src="https://user-images.githubusercontent.com/90430530/164916856-97537de8-7e99-4e61-809e-3dd4776612c9.png"
+    width="375"
+    height="560"
+    src="https://user-images.githubusercontent.com/90430530/164917001-ecacb144-5e8f-4f64-8a9f-c56b712af106.png"
   >
 </p>
 
