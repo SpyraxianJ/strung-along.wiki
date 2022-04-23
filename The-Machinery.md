@@ -76,7 +76,7 @@ Additionally, we are also experimenting with a root motion based controller, whi
 
 The input system is a flexible system built upon Unity's new input manager which allows for complete control over the inputs being sent to the character controller, allowing it to be compatible with both keyboard and controllers.
 
-It also allows for an easy way to create the new inputs which will be required in the future such as grabbing and interacting with [[prop]]s and [[lever]]s.
+It also allows for an easy way to create the new inputs which will be required in the future such as grabbing and interacting with [[prop]]s and levers.
 
 Aside from some minor additions, the input system is currently completely stable and functional, and will have any features added when they become required.
 
