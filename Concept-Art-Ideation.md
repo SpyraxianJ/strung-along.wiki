@@ -65,7 +65,7 @@ Modelled Props
     src="https://user-images.githubusercontent.com/90430530/164910080-ef009356-d0cc-4b95-a1f5-92e991b6c261.png"
   >
 <img 
-    width="2"
+    width="361"
     height="361"
     src="https://user-images.githubusercontent.com/90430530/164909987-71b42f82-f5da-4c37-bc49-87bd493ddb46.png"
   >
