@@ -54,7 +54,7 @@ Concept Sketches
   <img 
     width="600"
     height="400"
-    src="https://user-images.githubusercontent.com/90430530/164917216-5856c64d-dd5c-4796-926d-3d3cbaa46434.png"
+    src="https://user-images.githubusercontent.com/90430530/164919300-39579f32-d431-4715-94b3-ee3708ede13b.jpg"
   >
 </p>
 
