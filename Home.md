@@ -2,7 +2,7 @@
   <img 
     width="300"
     height="300"
-    src="![Strung_Along_Logo_Small](https://user-images.githubusercontent.com/90430530/164892498-aa996969-a069-45a9-a031-b78e207f5cbb.png)"
+    src="https://user-images.githubusercontent.com/90430530/164892498-aa996969-a069-45a9-a031-b78e207f5cbb.png"
   >
 </p>
 
