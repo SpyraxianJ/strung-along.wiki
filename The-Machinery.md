@@ -20,9 +20,9 @@ As the game progresses. a new button will be added to control [[anchor]]s in the
 
 The usage and limitations of the [[puppet]]s [[strings]] make up the core mechanics of Strung Along. Each [[puppet]] is bound to their own [[anchor]] point above the [[stage]] via their [[strings]], which restrict their movement around the playable environment. The [[strings]] are only so long, so players can only move a certain distance from their [[anchor]] before they can go no further. This is to encourage the cooperation between the two players, as different [[scene]]s will present the players with different anchor positions and will require the players to work together within their limited range to get each other to their respective goals. These [[anchor]]s can be moved by the players through the use of levers in some of the [[scene]]s as well as during the games final [[act]], where players have some degree of control over their own respective anchor points. Moving these [[anchor]]s around will also move the vicinity that the players can move about in, granting them access to previously inaccessible parts of the stage.
 
-![RangeDiagram](https://user-images.githubusercontent.com/90430530/164892237-d583e5e5-ffb9-433b-832f-e35e260d89b8.png)
+![RangeDiagram](https://user-images.githubusercontent.com/66589884/164910935-61de5ece-11ed-4084-a4d2-6e514668e446.png)
 
-![MovingRangeDiagram](https://user-images.githubusercontent.com/90430530/164892306-691112c3-ffc3-4d7c-9d4f-d253bb1cfde9.png)
+![MovingRangeDiagram](https://user-images.githubusercontent.com/66589884/164910897-5c487231-9ccc-41b9-885c-b7ef476407a6.png)
 
 ### Tangling
 
