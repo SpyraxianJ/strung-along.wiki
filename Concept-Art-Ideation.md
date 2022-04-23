@@ -3,14 +3,19 @@ Character Concepts
 Concept Sketches
 <p align="left">
   <img 
-    width="375"
-    height="560"
-    src="https://user-images.githubusercontent.com/90430530/164909164-97a03d5e-2aa9-4a75-8300-0f3c492cc7dd.png"
+    width="563"
+    height="365"
+    src="https://user-images.githubusercontent.com/90430530/164916733-41bbcca2-5034-40d5-bf9f-f0b9bc7baed5.png"
   >
 <img 
-    width="375"
-    height="560"
-    src="https://user-images.githubusercontent.com/90430530/164909170-b196c691-4162-4675-a394-cdeed5d04b4f.png"
+    width="563"
+    height="365"
+    src="https://user-images.githubusercontent.com/90430530/164916784-3d85694f-6503-4dee-b134-b057c263e29b.png"
+  >
+  <img 
+    width="563"
+    height="365"
+    src="https://user-images.githubusercontent.com/90430530/164916856-97537de8-7e99-4e61-809e-3dd4776612c9.png"
   >
 </p>
 
@@ -40,8 +45,23 @@ Concept Models
 Environment Concepts
 
 Concept Sketches
-
-Coloured Concepts
+<p align="left">
+  <img 
+    width="500"
+    height="360"
+    src="https://user-images.githubusercontent.com/90430530/164916229-46d1e4bc-6cb2-407f-a110-eedec130cf2d.jpg"
+  >
+<img 
+    width="370"
+    height="361"
+    src="https://user-images.githubusercontent.com/90430530/164909987-71b42f82-f5da-4c37-bc49-87bd493ddb46.png"
+  >
+<img 
+    width="361"
+    height="361"
+    src="https://user-images.githubusercontent.com/90430530/164910162-72542936-5fca-4aa1-9d10-3413547c769d.png"
+  >
+</p>
 
 Stage Concept
 <p align="left">
