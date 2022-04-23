@@ -31,8 +31,8 @@ Concept Models
     src="https://user-images.githubusercontent.com/90430530/164909467-f63e8521-742e-47ba-a634-5ba31f82e451.png"
   >
 <img 
-    width="350"
-    height="450"
+    width="356"
+    height="460"
     src="https://user-images.githubusercontent.com/90430530/164909447-6107beb5-fc59-486d-bdc9-a0353d725194.png"
   >
 </p>
