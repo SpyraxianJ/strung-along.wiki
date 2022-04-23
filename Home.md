@@ -1,3 +1,6 @@
+
+![Strung_Along_Logo](https://user-images.githubusercontent.com/90430530/164892360-85a1738a-f23f-4ed6-9bff-ffd877447607.png)
+
 Welcome to the Strung Along wiki!
 
 Two possessed [[puppet]]s are forced to perform a creepy play with the goal of escaping. Work together by tangling and untangling your [[strings]] to solve puzzles and reach the end of the performance.
