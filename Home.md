@@ -1,7 +1,7 @@
 <p align="center">
   <img 
-    width="350"
-    height="350"
+    width="300"
+    height="300"
     src="https://user-images.githubusercontent.com/90430530/164892498-aa996969-a069-45a9-a031-b78e207f5cbb.png"
   >
 </p>
