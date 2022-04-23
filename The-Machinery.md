@@ -22,11 +22,15 @@ The usage and limitations of the [[puppet]]s [[strings]] make up the core mechan
 
 ![RangeDiagram](https://user-images.githubusercontent.com/90430530/164892237-d583e5e5-ffb9-433b-832f-e35e260d89b8.png)
 
+![MovingRangeDiagram](https://user-images.githubusercontent.com/90430530/164892306-691112c3-ffc3-4d7c-9d4f-d253bb1cfde9.png)
+
 ### Tangling
 
 The players [[strings]] are also capable of tangling together. This will happen when the [[puppet]]s cross over each others [[strings]]. This will shorten the range of both players, further limiting their movement as well as shortening their strings. While on the surface, this may sound like a hinderance, that won't always be the case. There will be situations within some of the [[scene]]s where tangling strings with the other player will be required to solve the puzzle of that [[scene]].
 
-example image
+![UntangledDiagram](https://user-images.githubusercontent.com/90430530/164892327-c681adb9-8ee6-46d0-a68c-9d60d8f05ad9.png)
+
+![TangledDiagram](https://user-images.githubusercontent.com/90430530/164892299-2cc02cc7-c116-4f94-b264-674f7e582e31.png)
 
 For example, there is a [[scene]] in [[act]] 1 where the players are required to cross a gap, however the [[strings]] attached to the puppets in this scene are long, so trying to traverse the gap will result in them falling into the hole. To solve this issue, players will be required to deliberately tangle their [[strings]] and each pull a lever, to cross over the gap without falling in. This example demonstrates how tangling can be used in the [[puppet]]s favour as they work to solve the [[scene]]s and complete the game.
 
