@@ -76,13 +76,13 @@ Additionally, we are also experimenting with a root motion based controller, whi
 
 The input system is a flexible system built upon Unity's new input manager which allows for complete control over the inputs being sent to the character controller, allowing it to be compatible with both keyboard and controllers.
 
-It also allows for an easy way to create the new inputs which will be required in the future such as grabbing and interacting with [[props]] and [[levers]].
+It also allows for an easy way to create the new inputs which will be required in the future such as grabbing and interacting with [[prop]]s and [[lever]]s.
 
 Aside from some minor additions, the input system is currently completely stable and functional, and will have any features added when they become required.
 
 ### Level Manager
 
-The level manager is an important system that allows for the changing of [[scene]]s within each [[act]] by activating/deactivating game objects and moving said game objects such as [[anchor]] points and [[props]] around to their required locations, along with being able to trigger the changing of said [[scene]]s.
+The level manager is an important system that allows for the changing of [[scene]]s within each [[act]] by activating/deactivating game objects and moving said game objects such as [[anchor]] points and [[prop]]s around to their required locations, along with being able to trigger the changing of said [[scene]]s.
 
 ![LevelManager](https://user-images.githubusercontent.com/66589884/164910289-715edfcd-889f-48c4-a9af-81ea58baa74a.png)
 
