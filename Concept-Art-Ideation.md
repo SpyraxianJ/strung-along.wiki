@@ -59,6 +59,11 @@ Modelled Props
     height="376"
     src="https://user-images.githubusercontent.com/90430530/164909942-52f22f90-3dc0-4732-b05b-a26577157667.png"
   >
+<img 
+    width="411"
+    height="361"
+    src="https://user-images.githubusercontent.com/90430530/164909987-71b42f82-f5da-4c37-bc49-87bd493ddb46.png"
+  >
 </p>
 
 Main Pages:
