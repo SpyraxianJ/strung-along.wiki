@@ -64,9 +64,13 @@ Currently the main priority for the programmers developing strung along is worki
 
 The character controller is an easily adaptable controller that controls the [[puppet]]s and currently contains a large number of exposed inspector variables and features for designers to modify based on design requirements and playtest feedback.
 
+![CharacterControlledr](https://user-images.githubusercontent.com/66589884/164910241-753a41ba-0acd-4e69-b603-bd0fb5c40c24.PNG)
+
 The physics for the [[puppet]]'s [[strings]] is currently in development and a high priority.
 
 Additionally, we are also experimenting with a root motion based controller, which features a different style of movement that integrates animation directly into the control of the [[puppet]], which we are currently considering as a potential direction for the controller.
+
+![RootMotion](https://user-images.githubusercontent.com/66589884/164910264-e9c0814f-5c30-484c-896e-e8f269f355bc.PNG)
 
 ### Input System
 
@@ -78,13 +82,17 @@ Aside from some minor additions, the input system is currently completely stable
 
 ### Level Manager
 
-The level manager is an important system that allows for the changing of [[scene]]s within each [[act]] by activating/deactivating game objects and moving said game objects such as [[anchor]] points and [[props]] around to their required locations, along with being able to trigger
+The level manager is an important system that allows for the changing of [[scene]]s within each [[act]] by activating/deactivating game objects and moving said game objects such as [[anchor]] points and [[props]] around to their required locations, along with being able to trigger the changing of said [[scene]]s.
+
+![LevelManager](https://user-images.githubusercontent.com/66589884/164910289-715edfcd-889f-48c4-a9af-81ea58baa74a.png)
 
 The level manager does this in a highly modular way that requires no unity inspector-based referencing to ensure it is easy for designers to create and modify [[scene]]s without hassle.
 
 ### Pausing and UI
 
 Pausing is currently integrated with the input system and also contains a UI element that displays when the game is or isn't paused.
+
+![Pause](https://user-images.githubusercontent.com/66589884/164910299-0afced48-9490-45dd-ada0-32a658dd38e6.PNG)
 
 While not a time-sensitive priority, we are also working on Unity scene-to-scene transitions to move the player from the title screen to the gameplay.
 
