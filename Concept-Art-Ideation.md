@@ -42,8 +42,8 @@ Environment Concepts
 Concept Sketches
 <p align="left">
   <img 
-    width="3379"
-    height="2195"
+    width="1000"
+    height="900"
     src="https://user-images.githubusercontent.com/90430530/164916733-41bbcca2-5034-40d5-bf9f-f0b9bc7baed5.png"
   >
 <img 
