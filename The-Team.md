@@ -34,7 +34,7 @@ Roles:
 - SFX
 - Level ([[Scene]]) Design
 
-Joseph K - RMIT Composer
+Joseph K
 - 
 Roles:
 - Composer
