@@ -7,9 +7,13 @@
 Trello Board Links:
 -
 https://trello.com/b/W1ZkVfRE/design
+
 https://trello.com/b/OG8UOoAD/art
+
 https://trello.com/b/KSRbLUrQ/production
+
 https://trello.com/b/0mSyUk3q/programming
+
 
 
 Main Pages:
