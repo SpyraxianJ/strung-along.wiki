@@ -1,5 +1,7 @@
 # Mechanics
 
+https://trello.com/b/KSRbLUrQ/production
+
 Strung Along is a game centered around a combination of platforming and puzzle solving in the setting of a cursed [[puppet]] show. To achieve this, players must use [[puppet]] themed mechanics centered around the use of the [[strings]] that bind them to the [[stage]].
 
 ## Core Mechanics
@@ -40,6 +42,8 @@ Another use for the [[strings]] in Strung Along is climbing. Players will be abl
 
 ## The Progression
 
+https://trello.com/b/W1ZkVfRE/design
+
 The progression of the game follows the same type of structure as a traditional three [[act]] play. The game is separated into thirds based on the three [[act]] structure, with each puzzle/level within serving as a [[scene]] within the play. Each [[act]] contains a total of eight [[scene]]s, with each concluding with a special [[scene]] with a more advanced puzzle which must be repeated, serving as a type of 'boss level' before the conclusion of the [[act]]. Completing these final [[scene]]s will complete the [[act]] and grant players a new ability which will feature as the primary focus of the puzzles in the following [[act]]. As for the first [[act]], the puzzles will focus on the base mechanics. 
 
 ### Act 1
@@ -57,6 +61,8 @@ The games second [[act]] will expand on the core mechanics by adding new elastic
 The [[scene]]s in this act have the most difficult and complex puzzles in the game and center around the new mechanics mentioned above. 
 
 # Programming
+
+https://trello.com/b/0mSyUk3q/programming
 
 Currently, the main priority for the programmers developing strung along is working on 'minimum viable product' features, the features that are required in order for the game to be playable. Along with this, we also have some programmers working on refactoring old code and maintaining it's readability, this will ensure that we will be able to add, change and remove sections of code in the future with as little difficulty as possible. This allows the team to have the ability to make minor changes to the design without too many complications.
 
