@@ -1,0 +1,1 @@
+- players must tangle their strings to shorten them, pull the levers, and get tugged across the gap to their goals
