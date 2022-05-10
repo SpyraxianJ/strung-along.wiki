@@ -42,7 +42,7 @@ Individual Scenes:
 - [[Act 1 Scene 1]]
 - [[Act 1 Scene 2]]
 - [[Act 1 Scene 3]]
-- [[Ac1 1 Scene 4]]
+- [[Act 1 Scene 4]]
 - [[Act 1 Scene 5]]
 - [[Act 1 Scene 6]]
 - [[Act 1 Scene 7]]
