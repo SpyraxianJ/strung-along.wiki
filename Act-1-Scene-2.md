@@ -4,7 +4,7 @@ The purpose of this [[scene]] is to teach the players about the interact button,
 
 ## Objective
 
-The objective of this scene is for one [[puppet]] to pull an [[prop]] towards a pillar, revealing their goal. From there, the other [[puppet]] can stand on the object and climb their [[strings]], reaching the top of the pillar where there goal is located.
+The objective of this scene is for the rabbit [[puppet]] to pull an [[prop]] towards a pillar, revealing their goal hidden beneath it. From there, the bird [[puppet]] can stand on the object and climb their [[strings]], reaching the top of the pillar where their goal is located.
 
 Return to Main Pages:
 -
