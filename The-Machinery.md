@@ -16,7 +16,7 @@ There will be a button used for climbing your own strings. As mentioned in the [
 
 As the game progresses. a new button will be added to control [[anchor]]s in the games third [[act]]. 
 
-## The Strings:
+## The Strings
 
 ### Range
 
