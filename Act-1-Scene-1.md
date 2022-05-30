@@ -3,7 +3,9 @@
 - Players simply need to jump up to their respective goals without getting tangled.
 - Should the players get tangled, they can simply untangled and continue up to their goals.
 
-Return to Main Pages:
+# Return to Main Pages:
+
+Other ZTitle
 -
 
 - [[Home]]
