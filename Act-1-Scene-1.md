@@ -1,4 +1,4 @@
-# Purpose of the Scene
+### Purpose of the Scene
 - The first [[scene]] in the entire game.
 - This [[scene]] is intended to be a basic introduction to the games movement and the risk of entanglement. 
 - Players simply need to jump up to their respective goals without getting tangled.
