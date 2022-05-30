@@ -30,6 +30,7 @@ Sub Pages:
 
 - [[Act]]
 - [[Anchor]]
+- [[Lever]]
 - [[Prop]]
 - [[Puppet]]
 - [[Scene]]
