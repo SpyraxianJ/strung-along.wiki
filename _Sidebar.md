@@ -17,6 +17,8 @@
   * [[Goal]]
   * [[GrimReaper]]
   * [[LevelLoader]]
+    * [[LevelLoader.Direction]]
+    * [[LevelLoader.Timing]]
   * [[LevelManager]]
     * [[LevelManager.Act]]
     * [[LevelManager.Level]]
