@@ -8,20 +8,19 @@
   * [[Activator]]
     * [[ActvLever]]
     * [[ActvOnTouch]]
-* [[Reactor]]
-  * [[ReactColor]]
-  * [[ReactKill]]
-  * [[ReactMove]]
-  * [[ReactParticle]]
-* [[StagePropOverride]]
-
-
-* [[Goal]]
-* [[GrimReaper]]
-* [[LevelLoader]]
-* [[LevelManager]]
-  * Act
-  * Level
-  * StageProp
-* [[MoveProp]]
-* [[Spawnpoint]]
+  * [[Reactor]]
+    * [[ReactColor]]
+    * [[ReactKill]]
+    * [[ReactMove]]
+    * [[ReactParticle]]
+  * [[StagePropOverride]]
+***
+  * [[Goal]]
+  * [[GrimReaper]]
+  * [[LevelLoader]]
+  * [[LevelManager]]
+    * Act
+    * Level
+    * StageProp
+  * [[MoveProp]]
+  * [[Spawnpoint]]
