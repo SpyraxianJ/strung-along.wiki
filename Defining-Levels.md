@@ -18,7 +18,7 @@ In this situation, the game will load levels starting with `act1 > 1`, run throu
 * The game will try to load any non-child object whose name begins with `act`. Avoid naming objects `act` if they aren't an act.
   * It's fine to name a child object act.
 * An act can have any number of children and thus any number of levels.
-* Levels do not have to be numbered like `1`, `2`, `3` etc. in the hierarchy. (It's just a bit clearer if you do.)
+* Levels do not have to be numbered like `1`, `2`, `3` etc. in the hierarchy, and can in fact have any name you want. (It's just a bit clearer if you number them.)
   * The game will load levels in the order they are placed under their parent act.
 ## Requirements
 A level requires a certain selection of objects to be functional. These include win conditions and spawnpoints. The game will throw errors in the Unity console if any of these requirements are missing, but will attempt to run anyway. Keep an eye on the console when building levels.
