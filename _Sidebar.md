@@ -18,9 +18,9 @@
   * [[GrimReaper]]
   * [[LevelLoader]]
   * [[LevelManager]]
-    * Act
-    * Level
-    * StageProp
+    * [[LevelManager.Act]]
+    * [[LevelManager.Level]]
+    * [[LevelManager.StageProp]]
   * [[MoveProp]]
   * [[Spawnpoint]]
 * Character
