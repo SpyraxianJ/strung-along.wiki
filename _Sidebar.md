@@ -24,6 +24,21 @@
   * [[MoveProp]]
   * [[Spawnpoint]]
 * Character
-  * oeoeoeoeoeifieofe
+  * [[PuppetController]]
+  * [[PlayerInputHandler]]
+  * [[PuppetStringManager]]
+  * [[StringRoot]]
+  * [[PlayerControls]]
+  * [[PuppetAudio]]
+  * [[PuppetString]]
+  * [[StaminaBar]]
+  * [[TempGrab]]
 * GUI
-  * i3eioeiwoew
+  * [[GameData]]
+  * [[MenuSystem]]
+  * [[PauseMenu]]
+  * [[SaveSystem]]
+  * [[SettingsMenu]]
+  * [[Timer]]
+* idk what this is
+  * [[PlaytestUtility]]
