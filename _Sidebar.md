@@ -3,7 +3,8 @@
 ### [[Customising Transitions]]
 ### [[Interactive Props]]
 
-# Level Script Reference
+# Script Reference
+## Level
 * [[Activator]]
   * [[ActvLever]]
   * [[ActvOnTouch]]
@@ -14,7 +15,7 @@
   * [[ReactParticle]]
 * [[StagePropOverride]]
 
-Internal
+
 * [[Goal]]
 * [[GrimReaper]]
 * [[LevelLoader]]
