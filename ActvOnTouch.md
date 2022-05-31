@@ -8,10 +8,10 @@ Fires [[Reactor]]s when the attached GameObject is physically touched by a valid
 
 | | Name | Description |
 | --- | --- | --- |
-| List\<Collider> | extraActivators | Colliders that can activate. (Optional) |
+| List\<Collider> | extraActivators | Colliders that can activate as well as the players. (Optional) |
 | float | activationTime | Required time touching to fire. 0 for instant. |
 | float | resetTime | Required time touching to reset, or "cool down". 0 for instant. |
-| bool | accumulative | Speeds up activation time if multiple valid activators are touching. For example, two puppets would make a 2 second activation time take 1 second. |
+| bool | accumulative | Speeds up activation time if multiple valid bodies are touching. For example, two players touching at once would make a 2 second activation time take 1 second. |
 
 | | Name | Inherited From |
 | --- | --- | --- |
