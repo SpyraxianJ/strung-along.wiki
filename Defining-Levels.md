@@ -1,5 +1,5 @@
 ## Overview
-Levels in Strung Along are defined simply by creating an empty GameObject `act#` in the Unity hierarchy of the scene, and creating children of that object for each "level". Objects, hazards and props are then placed as children under that object to create the level. Thus a basic functional hierarchy could look like this:
+Levels in Strung Along are defined simply by creating an empty GameObject `act#` in the Unity hierarchy of the scene, and creating children of that object for each "level". Objects, hazards and props are then placed as children under _that_ object to create the level. Thus a basic functional hierarchy could look like this:
 * LevelManager
 * act1
   * 1
