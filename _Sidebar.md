@@ -4,10 +4,10 @@
 ### [[Interactive Props]]
 
 # Script Reference
-## Level
-* [[Activator]]
-  * [[ActvLever]]
-  * [[ActvOnTouch]]
+* Level
+  * [[Activator]]
+    * [[ActvLever]]
+    * [[ActvOnTouch]]
 * [[Reactor]]
   * [[ReactColor]]
   * [[ReactKill]]
