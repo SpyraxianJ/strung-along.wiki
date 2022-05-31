@@ -8,6 +8,10 @@ An activator is a component that can be placed on a [[prop]] to cause it to "act
 On it's own, an activator does not do anything. It simply defines what must be done to make _something_ happen, and that _something_ we define with a...
 ### [[Reactor]]
 A reactor component is the second half of the interaction, and is the "action" that we want to take when the activator is... activated. This could be moving a target prop, causing a particle effect, or killing a player.
+
+All Activator and Reactor components are located in `Assets/Scripts/Level Manager/`.
+
+For explanations on each Activator and Reactor, refer to the wiki pages for each on the sidebar.
 ## Putting it together
 Thus an interaction in the game is defined by an Activator component and a Reactor component placed on the same [[prop]]. A simple example would be the [[ActvOnTouch]] activator followed by the [[ReactMove]] reactor. As you could guess, this will cause the prop to activate when it's touched, and the action it takes is moving another prop. With just two components, we can make a button the player must jump on, that lifts a gate upward so the player can pass.
 
