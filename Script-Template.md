@@ -1,7 +1,7 @@
 ## Description
 _Inherits from: [[parent class]]_
 
-This is a template for writing doc pages for scripts.
+This is a template for writing doc pages for scripts. Hit "Edit", copypaste everything and slap it in your new page.
 
 You should only need to include public stuff, leave private/debug stuff out.
 
