@@ -3,7 +3,7 @@ _Path: [/Scripts/Level Manager/StagePropOverride.cs](../blob/main/Strung%20Along
 
 Component for overriding the default stage transition options. Relevant wiki page: [[Customising Transitions]].
 
-See also: [[LevelManager.StageProp]], [[LevelLoader]].
+See also: [[Data: StageProp]], [[LevelLoader]].
 
 ## Properties
 
