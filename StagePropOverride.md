@@ -1,9 +1,9 @@
 ## Description
 _Path: [/Scripts/Level Manager/StagePropOverride.cs](../blob/main/Strung%20Along%20Full%20Unity%20Scene/Assets/Scripts/Level%20Manager/StagePropOverride.cs)_
 
-Component for overriding the default stage transition options.
+Component for overriding the default stage transition options. Relevant wiki page: [[Customising Transitions]].
 
-See also: [[LevelManager.StageProp]], [[LevelLoader]], [[Customising Transitions]].
+See also: [[LevelManager.StageProp]], [[LevelLoader]].
 
 ## Properties
 
