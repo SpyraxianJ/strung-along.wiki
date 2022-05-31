@@ -1,5 +1,5 @@
 ## Description
-_Path: [/Scripts/Level%20Manager/Internal/GrimReaper.cs](../blob/main/Strung%20Along%20Full%20Unity%20Scene/Assets/Scripts/Level%20Manager/Internal/GrimReaper.cs)_
+_Path: [/Scripts/Level Manager/Internal/GrimReaper.cs](../blob/main/Strung%20Along%20Full%20Unity%20Scene/Assets/Scripts/Level%20Manager/Internal/GrimReaper.cs)_
 
 Internal component responsible for handling killing and respawning the players.
 
