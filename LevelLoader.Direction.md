@@ -3,7 +3,7 @@ _Path: [/Scripts/Level Manager/Internal/LevelLoader.cs](../blob/main/Strung%20Al
 
 Enum for defining the direction a [[prop]] can enter and exit the stage. Relevant wiki page: [[Customising Transitions]].
 
-See also: [[StagePropOverride]], [[StageProp]].
+See also: [[StagePropOverride]], [[Data: StageProp]].
 
 ## Options
 
