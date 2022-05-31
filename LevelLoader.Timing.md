@@ -3,7 +3,7 @@ _Path: [/Scripts/Level Manager/Internal/LevelLoader.cs](../blob/main/Strung%20Al
 
 Enum for defining the timing that a [[prop]] enters the stage. Relevant wiki page: [[Customising Transitions]].
 
-See also: [[StagePropOverride]], [[StageProp]].
+See also: [[StagePropOverride]], [[Data: StageProp]].
 
 ## Options
 
