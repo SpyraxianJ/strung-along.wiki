@@ -1,3 +1,5 @@
+# [[Home]]
+
 # Main Pages
 - [[The Team]] 
 - [[The Platform]]
