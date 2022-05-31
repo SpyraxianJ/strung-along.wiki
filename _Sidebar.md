@@ -5,9 +5,9 @@
 
 # Script Reference
 ## Level
-[[Activator]]
-  [[ActvLever]]
-  [[ActvOnTouch]]
+* [[Activator]]
+  * [[ActvLever]]
+  * [[ActvOnTouch]]
 * [[Reactor]]
   * [[ReactColor]]
   * [[ReactKill]]
