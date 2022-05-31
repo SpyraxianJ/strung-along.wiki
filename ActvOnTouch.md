@@ -19,3 +19,9 @@ Fires [[Reactor]]s when the attached GameObject is physically touched by a valid
 | AnimationCurve | curve | [[Activator]] |
 | bool | p1CanActivate | [[Activator]] |
 | bool | p2CanActivate | [[Activator]] |
+
+## Methods
+
+| | Declaration | Inherited From |
+| --- | --- | --- |
+| | fireAll(float progress) | [[Activator]] |
