@@ -10,7 +10,7 @@ By default, the game will load all props `Before` moving the player spawnpoints,
 
 When unloading the level, all props are moved at once off the `Top` of the stage.
 ## Changing Timing and Direction
-For some props, it might be beneficial or interesting to change their timing and/or the direction they enter and exit the stage. This is done via the [Stage Prop Override](https://github.com/SpyraxianJ/strung-along/blob/main/Strung%20Along%20Full%20Unity%20Scene/Assets/Scripts/Level%20Manager/StagePropOverride.cs) component. This component is placed on the desired Game Object to tell the game to treat it differently to the default values.
+For some props, it might be beneficial or interesting to change their timing and/or the direction they enter and exit the stage. This is done via the [[StagePropOverride]] component. This component is placed on the desired Game Object to tell the game to treat it differently to the default values.
 
 Simply drag the script `Assets/Scripts/Level Manager/StagePropOverride.cs` onto the object in the hierarchy and it will allow changing:
 * `Stage Move Direction`
