@@ -1,10 +1,10 @@
 ## Overview
-To fit with the stageplay theme, a level's objects are physically moved around to signify the switching of one level to another. This is split into three phases:
-1. Load next level's first props
+To fit with the stageplay theme, a level's objects are physically moved around to signify the switching of one [[scene]] to another. This is split into three phases:
+1. Load next level's first [[prop]]s
 2. Move the players to next level's spawnpoint
 3. Load next level's remaining props
 
-As we can see, there are two options for timing a prop to enter the stage: before and after the player spawnpoints.
+As we can see, there are two options for timing a prop to enter the [[stage]]: before and after the player [[anchor]]s are moved to the new spawnpoint.
 ### Default Behaviour
 By default, the game will load all props `Before` moving the player spawnpoints, and do so by moving them in from the `Top` of the stage.
 
