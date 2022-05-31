@@ -1,5 +1,5 @@
 ## Description
-_Path: [/Scripts/wherever.cs](../../tree/main/Strung%20Along%20Full%20Unity%20Scene/Assets/Scripts)_ -
+_Path: [/Scripts/wherever.cs](../blob/main/Strung%20Along%20Full%20Unity%20Scene/Assets/Scripts/Level%20Manager/Internal/Activator.cs)_ -
 _Inherits from: [[parent class]]_
 
 This is a template for writing doc pages for scripts. Hit "Edit", copypaste everything and slap it in your new page.
