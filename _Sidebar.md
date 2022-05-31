@@ -13,7 +13,8 @@
   * [[ReactMove]]
   * [[ReactParticle]]
 * [[StagePropOverride]]
-### Internal
+
+Internal
 * [[Goal]]
 * [[GrimReaper]]
 * [[LevelLoader]]
