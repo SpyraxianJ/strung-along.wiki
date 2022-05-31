@@ -21,7 +21,7 @@ In this situation, the game will load levels starting with `act1 > 1`, run throu
 * Levels do not have to be numbered like `1`, `2`, `3` etc. in the hierarchy, and can in fact have any name you want. (It's just a bit clearer if you number them.)
   * The game will load levels in the order they are placed under their parent act.
 ## Requirements
-A level requires a certain selection of objects to be functional. These include win conditions and spawnpoints. The game will throw errors in the Unity console if any of these requirements are missing, but will attempt to run anyway. Keep an eye on the console when building levels.
+A level requires a certain selection of objects to be functional. These include win conditions and spawnpoints. The game will throw errors in the Unity console if any of these requirements are missing, but will attempt to run anyway. Keep an eye on the console when building levels to make sure you don't miss something!
 
 At minimum a level must include these objects, which for ease of use are set up as prefabs in `Assets/Prefabs/Level`:
 * P1 Spawnpoint
