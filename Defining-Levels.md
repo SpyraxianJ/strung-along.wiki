@@ -1,5 +1,5 @@
 ## Overview
-Levels, or [[Scene]]s, in Strung Along are defined simply by creating an empty GameObject `act#` in the Unity hierarchy of the scene, and creating children of that object for each "level". Objects, hazards and props are then placed as children under _that_ object to create the level. Thus a basic functional hierarchy could look like this:
+Levels, or [[scene]]s, in Strung Along are defined simply by creating an empty [[act]] GameObject named `act#` in the Unity hierarchy of the scene, and creating children of that object for each "level". Objects, or [[prop]]s, are then placed as children under _that_ object to create the level. Thus a basic functional hierarchy could look like this:
 * LevelManager
 * act1
   * 1
@@ -23,7 +23,7 @@ In this situation, the game will load levels starting with `act1 > 1`, run throu
 ## Requirements
 A level requires a certain selection of objects to be functional. These include win conditions and spawnpoints. The game will throw errors in the Unity console if any of these requirements are missing, but will attempt to run anyway. Keep an eye on the console when building levels to make sure you don't miss something!
 
-At minimum a level must include these objects, which for ease of use are set up as prefabs in `Assets/Prefabs/Level`:
+At minimum a level must include these objects, which for ease of use are [set up as prefabs](https://github.com/SpyraxianJ/strung-along/tree/main/Strung%20Along%20Full%20Unity%20Scene/Assets/Prefabs/Level) in `Assets/Prefabs/Level`:
 * P1 Spawnpoint
 * P2 Spawnpoint
 * P1 Goal
