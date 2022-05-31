@@ -1,2 +1,3 @@
-# [[Defining Levels]]
-# [[Customising Transitions]]
+# Level Building
+### [[Defining Levels]]
+### [[Customising Transitions]]
