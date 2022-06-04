@@ -4,7 +4,7 @@ This [[scene]] serves to teach the players how to use [[anchor]] movement to tra
 
 ## Objective
 
-Players spawn on top of [[props]] surrounded by hazardous vine [[props]]. They then need to jump up to a [[lever]] that they each have access to, which will move the opposing players [[anchor]] across the [[stage]] towards their respective goals. They will then need to jump across as the [[anchor]]s move and climb up their [[strings]] to land on the archway [[prop]] and reach their goal.
+Players spawn on top of [[prop]]s surrounded by hazardous vine [[prop]]s. They then need to jump up to a [[lever]] that they each have access to, which will move the opposing players [[anchor]] across the [[stage]] towards their respective goals. They will then need to jump across as the [[anchor]]s move and climb up their [[strings]] to land on the archway [[prop]] and reach their goal.
 
 Return to Main Pages:
 -
