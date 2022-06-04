@@ -6,8 +6,15 @@
   >
 </p>
 
-Welcome to the Strung Along wiki!
+<p align="center">
+  <img 
+    width="300"
+    height="300"
+    src="https://drive.google.com/drive/folders/1_QhnA1zrs8DBaKUMeD2IYv0RCcjiJptH"
+  >
+</p>
 
+Welcome to the Strung Along wiki!
 
 Two possessed [[puppet]]s are forced to perform a creepy play with the goal of escaping. Work together by tangling and untangling your [[strings]] to solve puzzles and reach the end of the performance.
 
