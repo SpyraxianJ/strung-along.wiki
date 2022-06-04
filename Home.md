@@ -1,11 +1,3 @@
-<p align="center">
-  <img 
-    width="300"
-    height="300"
-    src="https://user-images.githubusercontent.com/90430530/164892498-aa996969-a069-45a9-a031-b78e207f5cbb.png"
-  >
-</p>
-
 ![New_strung_along_logo](https://user-images.githubusercontent.com/69892207/171999967-84e43ceb-9e8c-46f6-ae0a-dba2e733750e.png)
 
 Welcome to the Strung Along wiki!
