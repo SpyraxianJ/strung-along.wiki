@@ -6,7 +6,7 @@
   >
 </p>
 
-![strung_along_logo_2](https://user-images.githubusercontent.com/69892207/171999930-a3d3ee73-af01-4312-a8a3-239b449b40fd.png)
+![New_strung_along_logo](https://user-images.githubusercontent.com/69892207/171999967-84e43ceb-9e8c-46f6-ae0a-dba2e733750e.png)
 
 Welcome to the Strung Along wiki!
 
