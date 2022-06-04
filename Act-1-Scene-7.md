@@ -1,4 +1,10 @@
-- players must tangle their strings and pull their respective levers. The anchors will then move outwards, pulling the tangled puppets upwards to a platform. from there, they untangle and jump over to their respective goals.
+## Purpose
+
+The goal of this [[scene]] is to demonstrate how tangling can be used to rise upwards and reach higher platforms.
+
+## Objective
+
+Both players must start by tangling together to rise up to the top of the well [[prop]]. after reaching the higher platform, they will both pull a [[lever]] to move their [[anchor]]s across the [[scene]]. After untangling, both players are free to jump over to platforms in the background where their goals are located. 
 
 Return to Main Pages:
 -
