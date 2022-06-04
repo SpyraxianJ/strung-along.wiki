@@ -6,13 +6,7 @@
   >
 </p>
 
-<p align="center">
-  <img 
-    width="300"
-    height="300"
-    src="https://drive.google.com/drive/folders/1_QhnA1zrs8DBaKUMeD2IYv0RCcjiJptH"
-  >
-</p>
+![strung_along_logo_2](https://user-images.githubusercontent.com/69892207/171999930-a3d3ee73-af01-4312-a8a3-239b449b40fd.png)
 
 Welcome to the Strung Along wiki!
 
