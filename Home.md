@@ -33,7 +33,7 @@ Sub Pages:
 Individual Scenes:
 -
 
-- [[Act 1 Scene 6]]
+- [[Act 1 Scene 5]]
 - [[Act 1 Scene 3]]
 - [[Act 1 Scene 7]]
 - [[Act 1 Scene 4]]
@@ -47,9 +47,14 @@ Individual Scenes:
 - [[Act 3 Scene 2]]
 - [[Act 3 Scene 3]]
 
-Retired Scenes:
+Retired Scenes (will review and probably delete (need to rename some of these pages for link reasons)):
 -
 
 - [[Act 1 Scene 1]]
 - [[Act 1 Scene 2]]
 - [[Act 1 Scene 5]]
+- [[Act 1 Scene 3]]
+- [[Act 1 Scene 7]]
+- [[Act 1 Scene 4]]
+- [[Act 1 Scene 6]]
+
