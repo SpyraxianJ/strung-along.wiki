@@ -1,4 +1,5 @@
-
+- The rat comes in after a [[scene]] begins
+- Provides the player with a control based hint on how to complete the [[scene]]
 
 Return to Main Pages:
 -
