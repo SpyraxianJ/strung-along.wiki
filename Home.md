@@ -1,5 +1,7 @@
 ![New_strung_along_logo](https://user-images.githubusercontent.com/69892207/171999967-84e43ceb-9e8c-46f6-ae0a-dba2e733750e.png)
 
+
+
 Welcome to the Strung Along wiki!
 
 Two possessed [[puppet]]s are forced to perform a creepy play with the goal of escaping. Work together by tangling and untangling your [[strings]] to solve puzzles and reach the end of the performance.
@@ -46,3 +48,5 @@ Individual Scenes:
 - [[Act 3 Scene 1]]
 - [[Act 3 Scene 2]]
 - [[Act 3 Scene 3]]
+
+https://user-images.githubusercontent.com/69892207/171999967-84e43ceb-9e8c-46f6-ae0a-dba2e733750e.png
