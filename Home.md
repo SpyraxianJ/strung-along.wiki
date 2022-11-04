@@ -37,11 +37,11 @@ Individual Scenes:
 - [[Act 1 Scene 2]]
 - [[Act 1 Scene 3]]
 
-- [[Act 1 Scene 5(Unused)]]
-- [[Act 1 Scene 3(Unused)]]
-- [[Act 1 Scene 7(Unused)]]
-- [[Act 1 Scene 4(Unused)]]
-- [[Act 1 Scene 6(Unused)]]
+- [[Act 1 Scene 5 (Unused)]]
+- [[Act 1 Scene 3 (Unused)]]
+- [[Act 1 Scene 7 (Unused)]]
+- [[Act 1 Scene 4 (Unused)]]
+- [[Act 1 Scene 6 (Unused)]]
 
 - [[Act 2 Scene 1]]
 - [[Act 2 Scene 2]]
