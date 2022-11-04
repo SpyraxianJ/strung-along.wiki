@@ -1,5 +1,3 @@
-![New_strung_along_logo](https://user-images.githubusercontent.com/69892207/171999967-84e43ceb-9e8c-46f6-ae0a-dba2e733750e.png)
-
 ![](https://github.com/SpyraxianJ/strung-along/blob/main/Strung%20Along%20Full%20Unity%20Scene/Assets/Sprites/Strung_Along_logo_NEW.png)
 
 Welcome to the Strung Along wiki!
@@ -49,4 +47,3 @@ Individual Scenes:
 - [[Act 3 Scene 2]]
 - [[Act 3 Scene 3]]
 
-https://user-images.githubusercontent.com/69892207/171999967-84e43ceb-9e8c-46f6-ae0a-dba2e733750e.png
