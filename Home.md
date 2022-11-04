@@ -39,13 +39,9 @@ Individual Scenes:
 - [[Act 1 Scene 2]]
 - [[Act 1 Scene 3]]
 
--
-
 - [[Act 2 Scene 1]]
 - [[Act 2 Scene 2]]
 - [[Act 2 Scene 3]]
-
--
 
 - [[Act 3 Scene 1]]
 - [[Act 3 Scene 2]]
