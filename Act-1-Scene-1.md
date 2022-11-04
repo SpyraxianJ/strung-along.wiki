@@ -1,10 +1,10 @@
 ## Purpose
 
 The purpose of this [[scene]] is to teach players about:
-- The basic movement mechanics of the game.
-- The way [[lever]]s function.
-- The importance of timing when using the [[lever]]s.
-- Introduces the [[hint rat]].
+- The basic movement mechanics of the game
+- The way [[lever]]s function
+- The importance of timing when using the [[lever]]s
+- Introduces the [[hint rat]]
 
 ## Description
 
@@ -12,9 +12,9 @@ Both [[puppet]]s start atop a cottage [[prop]] on the left side of the [[stage]]
 
 ## Hints
 
-- Move.
-- Jump.
-- Grab.
+- Move
+- Jump
+- Grab
 
 Return to Main Pages:
 -
