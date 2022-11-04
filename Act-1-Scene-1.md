@@ -14,7 +14,7 @@ Both [[puppet]]s start atop a cottage [[prop]] on the left side of the [[stage]]
 
 - Move.
 - Jump.
-- Grab
+- Grab.
 
 Return to Main Pages:
 -
