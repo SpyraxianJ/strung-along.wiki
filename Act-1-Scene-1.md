@@ -6,7 +6,7 @@ This [[scene]] serves as an introduction to the game and it's base mechanics. It
 
 Both Players start atop a cottage [[prop]] on the left side of the [[stage]], with their [[anchor]]s positioned directly above them. There are a pair of [[lever]]s positioned behind the players which can be pulled to move their [[anchor]] points across the stage to another cottage [[prop]] with the [[mask]]s positioned atop it.
 
-## Hint
+## Hints
 
 - Move
 - Jump
