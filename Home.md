@@ -23,6 +23,7 @@ Sub Pages:
 
 - [[Act]]
 - [[Anchor]]
+- [[Hint Rat]]
 - [[Lever]]
 - [[Mask]]
 - [[Prop]]
