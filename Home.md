@@ -24,6 +24,7 @@ Sub Pages:
 - [[Act]]
 - [[Anchor]]
 - [[Lever]]
+- [[Mask]]
 - [[Prop]]
 - [[Puppet]]
 - [[Scene]]
