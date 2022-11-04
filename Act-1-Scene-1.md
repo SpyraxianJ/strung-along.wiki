@@ -1,5 +1,11 @@
 ## Purpose
 
+The purpose of this [[scene]] is to teach players about:
+- The basic movement mechanics of the game
+- The way [[lever]]s function
+- The importance of timing when using the [[lever]]s
+- Introduces the [[hint rat]]
+
 This [[scene]] serves as an introduction to the game and it's base mechanics. It teaches players about the [[lever]]s and how they interact with the [[anchor]]s and how they can be used to solve puzzles in the game. Additionally, the [[scene]] allows players to roam around the [[stage]] to get comfortable with the movement mechanics.
 
 ## Objective
