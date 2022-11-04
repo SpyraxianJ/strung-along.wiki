@@ -1,7 +1,7 @@
 ## Purpose
 
 The purpose of this [[scene]] is to teach players about:
-- The tangle mechanics, and how they can be used to the players advantage.
+- The tangle mechanics, and how they can be used to the players advantage
 
 ## Description
 
