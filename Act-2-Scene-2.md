@@ -10,7 +10,7 @@ Both [[puppet]]s spawn on the right side of the [[stage]] in front of a breakabl
 
 ## Hints
 
-- 
+- Pull and release (Slingshot)
 
 Return to Main Pages:
 -
