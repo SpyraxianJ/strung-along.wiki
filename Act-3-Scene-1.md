@@ -1,7 +1,7 @@
 ## Purpose
 
 The purpose of this [[scene]] is to teach players about:
-- using the tangle mechanic in unison with other mechanics
+- Using multiple mechanics in unison
 
 ## Description
 
