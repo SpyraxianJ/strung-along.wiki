@@ -1,6 +1,6 @@
 ## Purpose
 
-The purpose of this scene is to teach players about:
+The purpose of this [[scene]] is to teach players about:
 - Movable [[prop]]s
 - The ability for player to grab their [[strings]]
 - [[Stage]] hazards
