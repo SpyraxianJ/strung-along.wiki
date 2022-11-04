@@ -1,7 +1,7 @@
 ## Purpose
 
 The purpose of this [[scene]] is to teach players about:
-- using multiple mechanics in unison
+- Using multiple mechanics in unison
 
 ## Description
 
