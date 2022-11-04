@@ -1,1 +1,0 @@
-The masks serve as the goals for the player in each [[scene]]. 
