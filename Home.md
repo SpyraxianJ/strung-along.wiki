@@ -33,11 +33,15 @@ Sub Pages:
 Individual Scenes:
 -
 
-- [[Act 1 Scene 5]]
+- [[Act 1 Scene 1]]
+- [[Act 1 Scene 2]]
 - [[Act 1 Scene 3]]
-- [[Act 1 Scene 7]]
-- [[Act 1 Scene 4]]
-- [[Act 1 Scene 6]]
+
+- [[Act 1 Scene 5(Unused)]]
+- [[Act 1 Scene 3(Unused)]]
+- [[Act 1 Scene 7(Unused)]]
+- [[Act 1 Scene 4(Unused)]]
+- [[Act 1 Scene 6(Unused)]]
 
 - [[Act 2 Scene 1]]
 - [[Act 2 Scene 2]]
@@ -50,11 +54,10 @@ Individual Scenes:
 Retired Scenes (will review and probably delete (need to rename some of these pages for link reasons)):
 -
 
-- [[Act 1 Scene 1]]
-- [[Act 1 Scene 2]]
-- [[Act 1 Scene 5]]
-- [[Act 1 Scene 3]]
-- [[Act 1 Scene 7]]
-- [[Act 1 Scene 4]]
-- [[Act 1 Scene 6]]
-
+- [[Act 1 Scene 1 (Unused)]]
+- [[Act 1 Scene 2 (Unused)]]
+- [[Act 1 Scene 3 (Unused)]]
+- [[Act 1 Scene 4 (Unused)]]
+- [[Act 1 Scene 5 (Unused)]]
+- [[Act 1 Scene 6 (Unused)]]
+- [[Act 1 Scene 7 (Unused)]]
